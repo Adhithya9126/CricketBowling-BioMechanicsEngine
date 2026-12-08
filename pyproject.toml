@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bowler-biomechanics-engine"
+version = "1.1.0"
+description = "Cricket fast-bowling biomechanics engine for ICC 15-degree elbow extension analysis using YOLOv8-Pose ONNX"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "onnxruntime>=1.16.0",
+]
+
+[project.optional-dependencies]
+export = ["ultralytics>=8.1.0", "onnx>=1.14.0", "onnxsim>=0.4.0"]
+dev = ["pytest>=7.4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["python"]

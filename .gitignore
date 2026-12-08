@@ -1,0 +1,35 @@
+# Build & Virtual Environments
+build/
+cmake-build-*/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+egg-info/
+
+# Binary Models & Video Assets (fetched/generated via scripts/)
+*.onnx
+*.pt
+*.mp4
+*.ogv
+*.avi
+*.mov
+*.mkv
+
+# Outputs & Telemetry Exports
+output/
+*.csv
+*.json
+!pyproject.toml
+!.vscode/*.json
+
+# Logs & OS Files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
